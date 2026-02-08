@@ -2,7 +2,7 @@ import constants
 
 class Piece:
     def __init__(self, name):
-        self.location = (3, 1)  # Default starting location
+        self.location = (4, 0)  # Default starting location
         self.color = constants.BLOCKS[name.upper()][1]
         self.piece = constants.BLOCKS[name.upper()][0]
 

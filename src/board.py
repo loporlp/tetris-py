@@ -28,12 +28,23 @@ class Board:
                 if self.board[y][x] != 2:
                     pygame.draw.rect(
                         screen,
-                        self.piece.color if self.board[y][x] == 1 else "black",
+                        "white",
                         pygame.Rect(
                             constants.PLAY_AREA_LOCATION[0] + x * constants.BLOCK_SIZE[0],
                             constants.PLAY_AREA_LOCATION[1] + y * constants.BLOCK_SIZE[1],
                             constants.BLOCK_SIZE[0],
                             constants.BLOCK_SIZE[1],
+                        ),
+                    )
+                        
+                    pygame.draw.rect(
+                        screen,
+                        self.piece.color if self.board[y][x] == 1 else "black",
+                        pygame.Rect(
+                            constants.PLAY_AREA_LOCATION[0] + x * constants.BLOCK_SIZE[0],
+                            constants.PLAY_AREA_LOCATION[1] + y * constants.BLOCK_SIZE[1],
+                            constants.BLOCK_SIZE[0] - 2,
+                            constants.BLOCK_SIZE[1] - 2,
                         ),
                     )
 
